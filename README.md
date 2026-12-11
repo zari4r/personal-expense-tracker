@@ -5,7 +5,9 @@ A desktop application developed with Python and Tkinter to manage personal incom
 ## Overview
 
 Personal Expense Tracker is a simple financial management application that allows users to record transactions, track income and expenses, and monitor their balance through a graphical user interface.
+## Application Screenshot
 
+![Personal Expense Tracker Dashboard](screenshots/dashboard.png)
 ## Features
 
 - Add income and expense transactions

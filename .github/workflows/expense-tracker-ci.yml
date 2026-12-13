@@ -1,3 +1,4 @@
+
 name: My First Workflow
 
 on:
@@ -23,8 +24,4 @@ jobs:
 
       - name: Run Python code
         run: |
-          expenses = [150000, 200000, 100000]
-          total = sum(expenses)
-          print("My first GitHub Action!")
-          print(f"Total expenses: {total} Toman")
-          assert total == 450000
+          python -c "expenses = [150000, 200000, 100000]; total = sum(expenses); print('My first GitHub Action!'); print(f'Total expenses: {total} Toman'); assert total == 450000"

@@ -1,4 +1,4 @@
-name: My First Workflow
+name: Run Python Program
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
+  run-python:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,9 +19,5 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Check Python syntax
-        run: python -m compileall .
-
-      - name: Run Python code
-        run: |
-          python -c "expenses = [150000, 200000, 100000]; total = sum(expenses); print('My first GitHub Action!'); print(f'Total expenses: {total} Toman'); assert total == 450000"
+      - name: Run Python program
+        run: python hello.py
